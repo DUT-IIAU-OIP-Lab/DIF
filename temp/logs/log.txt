@@ -1,0 +1,18 @@
+2022-11-03 16:47:12,268 ./save/time+1103-164712-1+1-res50-aba-3dataset-beta-F3loss-128-234layer
+2022-11-03 17:10:35,728 sum loss:929.0200
+2022-11-03 17:10:36,571 compute F-measure mae
+2022-11-03 17:10:42,003 Epoch:1,F-measure-:0.7890,  MAE:0.1501, S-measure:0.8103 
+2022-11-03 17:10:42,004 Best F-measure:0.7890, correspond MAE:0.1501,correapond S-measure:0.8103, correspond EPOCH:1 
+2022-11-03 17:32:25,937 sum loss:574.7997
+2022-11-03 17:32:26,656 compute F-measure mae
+2022-11-03 17:32:36,656 Epoch:2,F-measure-:0.8296,  MAE:0.0859, S-measure:0.8684 
+2022-11-03 17:32:36,657 Best F-measure:0.8296, correspond MAE:0.0859,correapond S-measure:0.8684, correspond EPOCH:2 
+2022-11-03 17:53:03,267 sum loss:402.0687
+2022-11-03 17:53:04,020 compute F-measure mae
+2022-11-03 17:53:09,286 Epoch:3,F-measure-:0.8016,  MAE:0.0841, S-measure:0.8556 
+2022-11-03 18:10:41,988 sum loss:316.2519
+2022-11-03 18:10:42,824 compute F-measure mae
+2022-11-03 18:10:48,278 Epoch:4,F-measure-:0.8507,  MAE:0.0537, S-measure:0.8952 
+2022-11-03 18:10:48,278 Best F-measure:0.8507, correspond MAE:0.0537,correapond S-measure:0.8952, correspond EPOCH:4 
+2022-11-03 18:19:47,228 
+Best RGB: F-measure:0.8507, correspond MAE:0.0537,correapond S-measure:0.8952, correspond EPOCH:4 
